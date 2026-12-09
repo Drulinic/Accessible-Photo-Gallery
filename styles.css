@@ -59,3 +59,16 @@ h1 { margin: 0 0 20px; text-align: center; font-size: clamp(1.5rem, 4vw, 2rem); 
   body { padding: 22px 14px; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 }
+
+@media (min-width: 772px) {
+  .tiles { grid-template-columns: repeat(2, 45vw); }
+  .tile { width: 45vw; }
+  .tile img { max-height: 30vh; }
+}
+
+@media (min-width: 998px) {
+  main { width: 100%; max-width: none; }
+  .tiles { grid-template-columns: repeat(3, 30vw); }
+  .tile { width: 30vw; }
+  .tile img { max-height: none; }
+}
